@@ -1,5 +1,9 @@
 # grokbot-cdp
 
+<!-- infra:badges:start -->
+![Infra](https://img.shields.io/badge/Infra-yes-teal) ![Layer](https://img.shields.io/badge/Layer-L6%20services-green) ![Kind](https://img.shields.io/badge/Kind-service-informational) ![Residence](https://img.shields.io/badge/Residence-on--demand-lightgrey) ![Autostart](https://img.shields.io/badge/Autostart-none-lightgrey) ![Visibility](https://img.shields.io/badge/Visibility-public-brightgreen)
+<!-- infra:badges:end -->
+
 用 Python 驱动 Grok Bot（xAI 的 computer-use agent）背后那台云主机，走 Chrome DevTools Protocol，因为它根本没有 API 可调。
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-orange?style=flat)](pyproject.toml)

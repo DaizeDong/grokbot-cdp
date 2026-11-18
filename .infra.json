@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "layer": 6,
+  "kind": "service",
+  "residence": "on-demand",
+  "autostart": "none",
+  "selfheal": null,
+  "visibility": "PUBLIC"
+}
