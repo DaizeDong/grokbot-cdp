@@ -4,7 +4,7 @@
 ![Infra](https://img.shields.io/badge/Infra-yes-teal) ![Layer](https://img.shields.io/badge/Layer-L6%20services-green) ![Kind](https://img.shields.io/badge/Kind-service-informational) ![Residence](https://img.shields.io/badge/Residence-on--demand-lightgrey) ![Autostart](https://img.shields.io/badge/Autostart-none-lightgrey) ![Visibility](https://img.shields.io/badge/Visibility-public-brightgreen)
 <!-- infra:badges:end -->
 
-用 Python 驱动 Grok Bot（xAI 的 computer-use agent）背后那台云主机，走 Chrome DevTools Protocol，因为它根本没有 API 可调。
+用这个 Python 库可以控制 Grok Bot 的远程桌面。它通过 Chrome DevTools Protocol（CDP）连接到已登录客户端的 noVNC 视图，就能截图、点击和输入文字。
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-orange?style=flat)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

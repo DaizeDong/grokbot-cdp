@@ -4,7 +4,7 @@
 ![Infra](https://img.shields.io/badge/Infra-yes-teal) ![Layer](https://img.shields.io/badge/Layer-L6%20services-green) ![Kind](https://img.shields.io/badge/Kind-service-informational) ![Residence](https://img.shields.io/badge/Residence-on--demand-lightgrey) ![Autostart](https://img.shields.io/badge/Autostart-none-lightgrey) ![Visibility](https://img.shields.io/badge/Visibility-public-brightgreen)
 <!-- infra:badges:end -->
 
-Drive the cloud machine behind a Grok Bot (xAI's computer-use agent) from Python, over the Chrome DevTools Protocol, because there is no API to call.
+A Python library for controlling the Grok Bot remote desktop. It connects to the signed-in app's noVNC view over the Chrome DevTools Protocol (CDP) to take screenshots, click, and type.
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-orange?style=flat)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
